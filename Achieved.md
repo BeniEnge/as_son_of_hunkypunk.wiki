@@ -1,9 +1,44 @@
 ###1. Compass Button (Generic)
 
+   **About**<br>
+   The idea behind this feature is to improve the user experience while playing. Instead of relying only on the pure text communication wit the game through the interpreter, some buttons with the most often used commands are being added. Here, in the generic Compass Button, the four compass direction are implemented to ease up the in-game player movement. The button consists of for arrows and is place in the right bottom corner, right above the keyboard. When pressed, it acts as if the user has typed by hand the respective direction command. Resulting in a game movement in the given direction.
+
+   **Frontend**<br>
+
+   **Backend**<br>
+The compass consisting buttons are added to the View of the Interpreter activity. In the respective `OnClicklistener` a binary semaphore is being used to keep the execution block atomic, i.e. the actions of setting the flag and sending a `KEYCODE_ENTER` to print the *input* are executed as an unified and consistent action. In the class Glk all the set and released flags are being controlled. TextBufferWindow's TextWatcher in the CommandView is responsible for the reading of the input. There given the flag is set, the direction is passed onto the the `lineInputAccepted()` method to create a LineInputEvent. The hack used here is, that due to the sent enter signal the text (`""`) is overwritten with the set flag value. Now, because of the semaphore we are always on the safe side, because the whole sequence of operations is turned into one single atomic action. At the end the flag is freed.
+
+Please, see the [[Planned|Planned]] page for the Drag'nDrop Shortcut Commands & expanded Compass.
+
 ###2. FilePath
+   **About**<br>
+
+   **Frontend**<br> 
+
+   **Backend**<br>
+ 
 
 ###3. Android Studio Porting
+   **About**<br>
+
+   **Frontend**<br> 
+
+   **Backend**<br>
+ 
 
 ###4. Swipe
+   **About**<br>
 
+   **Frontend**<br> 
+
+   **Backend**<br>
+ 
 ###5. Day & Night Mode
+   **About**<br>
+A user requested feature. Its purpose is to soothe the player's eyes when playing in the dark presenting a user-friendly game environment. It reverts the colours depending on the user's preferences. 
+
+   **Frontend**<br> 
+An On/Off-Switch Preference is used for the function layout. The name of the preference is simply "Night Mode" and it can be found in the preferences menu. Its default value is `false` or just *off*. When toggled a toast message appears. In the PreferenceActivity class the toggled mode values are set. These represent the background colour, the text colour and the input style. For a night background is chosen dark grey (`Color.DKGRAY`). In the Night Mode the text colour, black by default, is reverted to white. The input style remains bold but with a changed colour - red. The default input style's colour is dark green.
+
+   **Backend**<br>
+The reverting of the colours comes off as setting the respective constants in the TextBufferWindow class and then applying those with their methods in the View-constructors of the Command-, Prompt- and _View-views. When, additionally set in the `onPreDraw` method the colours are being refreshed right away. (For Issue #9 fix, please, see [this](https://github.com/BeniEnge/as_son_of_hunkypunk/issues/9)). Especially, useful for phones, where there is a built-in Preference Menu as a Button (e.g. Samsung Galaxy S4). Since SharedPreferences are used, the lastly set switch value is easily restored. Since the input style is normally created as a resource, it is only compiled and not dynamically available to change. Because of that another style - `STYLE_NIGHT`, is created and swapped on the spot. Lastly, the set preference mode is persistent and remembers its last state.
