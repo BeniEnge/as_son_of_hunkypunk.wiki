@@ -1,7 +1,9 @@
-###1. Compass Button
+###1. Compass Button (Generic)
 
 ###2. FilePath
 
-###3. Swipe
+###3. Android Studio Porting
 
-###4. Day & Night Mode
+###4. Swipe
+
+###5. Day & Night Mode
