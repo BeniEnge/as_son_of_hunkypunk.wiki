@@ -6,11 +6,11 @@ This is the wiki-page about the Android application "Son of Hunkypunk". Currentl
 1. [[Development Team|Development Team]]
 2. [[About|]]  
 3. [[Enhancements|]]  
-  1. [[Achieved|]]
-  2. [[Planned|]]  
+  1. [[Achieved|Achieved]]
+  2. [[Planned|Planned]]  
 4. [[Bug Fixes|]]  
-  1. [[Achieved|]]  
-  2. [[Planned|]]  
+  1. [[Achieved|Achieved Bug Fixes]]  
+  2. [[Planned|Planned Bug Fixes]]  
 5. [[Documentation|]]
 
 
