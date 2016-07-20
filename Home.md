@@ -4,10 +4,9 @@ This is the wiki-page about the Android application "Son of Hunkypunk". Currentl
 
 
 1. [[Development Team|Development Team]]
-2. [[About|]]  
-3. [[Enhancements|]]  
-4. [[Bug Fixes|]]    
-5. [[Documentation|]]
+2. [[Enhancements|]]  
+3. [[Bug Fixes|]]    
+4. [[Documentation|]]
 
 
 
