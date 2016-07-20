@@ -5,6 +5,7 @@
 
    **Frontend**<br>
 The frontend uses some drawable, in the form of arrows to signal the four directions. The background of which is transperent. The are being overlain the main text view, in the bottom right corner. This particular setting was mainly useful for players who tend to use their thumbs when using the device.
+
    **Backend**<br>
 The compass consisting buttons are added to the View of the Interpreter activity. In the respective `OnClicklistener` a binary semaphore is being used to keep the execution block atomic, i.e. the actions of setting the flag and sending a `KEYCODE_ENTER` to print the *input* are executed as an unified and consistent action. In the class Glk all the set and released flags are being controlled. TextBufferWindow's TextWatcher in the CommandView is responsible for the reading of the input. There given the flag is set, the direction is passed onto the the `lineInputAccepted()` method to create a LineInputEvent. The hack used here is, that due to the sent enter signal the text (`""`) is overwritten with the set flag value. Now, because of the semaphore we are always on the safe side, because the whole sequence of operations is turned into one single atomic action. At the end the flag is freed.
 
@@ -42,3 +43,11 @@ An On/Off-Switch Preference is used for the function layout. The name of the pre
 
    **Backend**<br>
 The reverting of the colours comes off as setting the respective constants in the TextBufferWindow class and then applying those with their methods in the View-constructors of the Command-, Prompt- and _View-views. When, additionally set in the `onPreDraw` method the colours are being refreshed right away. (For Issue #9 fix, please, see [this](https://github.com/BeniEnge/as_son_of_hunkypunk/issues/9)). Especially, useful for phones, where there is a built-in Preference Menu as a Button (e.g. Samsung Galaxy S4). Since SharedPreferences are used, the lastly set switch value is easily restored. Since the input style is normally created as a resource, it is only compiled and not dynamically available to change. Because of that another style - `STYLE_NIGHT`, is created and swapped on the spot. Lastly, the set preference mode is persistent and remembers its last state.
+
+###6. TypeToCopy and Shortcut Commands
+
+   **About**<br>
+
+   **Frontend**<br> 
+
+   **Backend**<br>
