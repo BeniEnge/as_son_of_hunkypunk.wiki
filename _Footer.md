@@ -1,1 +1,1 @@
-The application is in accordance to the GNU General Public License
+The application is in accordance with the GNU General Public License
