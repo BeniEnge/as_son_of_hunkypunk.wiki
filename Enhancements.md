@@ -30,10 +30,19 @@ As the latest prior version of 'Son of Hunky Punk' was not compatible with Andro
 
 ###4. Swipe
    **About**<br>
+This feature allows the users to scroll through all available IF games very easily in the game details. In the previous version this was not possible - the user could open a game in the main menu but it was impossible to move to another game from the game details. To pick another game the user had to go back to the main menu.
+
 
    **Frontend**<br> 
+To scroll through all the games simply use your finger to slide the screen from left to right or the other way round. This also works in landscape mode.
 
    **Backend**<br>
+The class GamesList is responsible for listing all IF games is saving the `position` and the `ID` of each game. `position` is the index of each game in the displayed list, meaning at which position the game will be displayed. `ID` is the index from the local database of the IFs.
+The mapping from `ID` to `position` is done with an Array which is created when the GamesList view is created.
+
+Whenever the user switches to the game details, the `position` is looked up in the array. Thus, we can conclude which game has to be loaded and displayed next when the slide gesture is executed.
+The detection of the swipe gesture is done by the SwipeDetector.
+
  
 ###5. Day & Night Mode
    **About**<br>
@@ -48,6 +57,7 @@ The reverting of the colours comes off as setting the respective constants in th
 ###6. TypeToCopy and Shortcut Commands
 
    **About**<br>
+
 
    **Frontend**<br> 
 
