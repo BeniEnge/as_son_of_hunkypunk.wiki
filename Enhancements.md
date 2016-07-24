@@ -20,14 +20,12 @@ Now the user can change the file path from which the IFs are loaded in the setti
 The user can change or restore the file path in the settings. The search for IFs is recursively, so when choosing another folder to load from, all games in this folder and each sub-folder will be displayed in the main menu. Thus, if the root folder is selected, all games on the device will be displayed.
 
    **Backend**<br>
-
+ 
 
 ###3. Android Studio Porting
    **About**<br>
-
-   **Frontend**<br> 
-
-   **Backend**<br>
+As we started working on this project we decided to work with Android Studio because of the native Android Support, the Gradle Integration and the clear layout.
+As the latest prior version of 'Son of Hunky Punk' was not compatible with Android Studio. We could solve this by compiling the libraries - that were not recognized by Android Studio - with the Android NDK. Afterwards the libraries could simply be imported and the whole project was ported to Android Studio.
  
 
 ###4. Swipe
