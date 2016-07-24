@@ -11,13 +11,16 @@ The compass consisting buttons are added to the View of the Interpreter activity
 
 There was an intended Drag'nDrop Compass, but since the feature was thrown away, any further optimizations are stalled.
 
-###2. FilePath
+###2. File Path
    **About**<br>
+The goal of this feature was to enable the users to manually pick the folder from which the IF games are loaded. So far it was only possible to load games from the default folder, which could cause problems if the user was using several different IF interpreters or wanted to load games from an external memory card.
+Now the user can change the file path from which the IFs are loaded in the settings or restore the default file path and load from the preset folder.
 
    **Frontend**<br> 
+The user can change or restore the file path in the settings. The search for IFs is recursively, so when choosing another folder to load from, all games in this folder and each sub-folder will be displayed in the main menu. Thus, if the root folder is selected, all games on the device will be displayed.
 
    **Backend**<br>
- 
+
 
 ###3. Android Studio Porting
    **About**<br>
