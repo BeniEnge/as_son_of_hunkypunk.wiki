@@ -16,6 +16,6 @@ The issue is to be found [here](https://github.com/BeniEnge/as_son_of_hunkypunk/
 
 ##4. Selector Bug
 
-Adding it here, because of strong suspicions that it was persistent before too. The issue to it: [here](). For some reason, neither `setSelection()`, nor `append()` succeed to set the selector for long time. It jumps to position `0` as soon as the Editable is being refreshed. 
+Adding it here, because of strong suspicions that it was persistent before too. The issue to it: [here](https://github.com/BeniEnge/as_son_of_hunkypunk/issues/51). For some reason, neither `setSelection()`, nor `append()` succeed to set the selector for long time. It jumps to position `0` as soon as the Editable is being refreshed. 
 
 Workaround: The fix involves the method `onSelectionChanged()`  in `CommandView` to be overridden. There, the problem is tackled directly, countering the problem. So, whenever there is a such unwanted *jump* it corrects the position. In addition, the `<%>`-points are selected accordingly.  
